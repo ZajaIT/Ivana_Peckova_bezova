@@ -1,0 +1,3338 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Nehtové studio Ivana Pěčková | Přerov</title>
+  <meta name="description" content="Nehtové studio Ivana Pěčková v Přerově. Luxusní péče o Vaše ruce a nehty, manikúra a modeláž nehtů.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --wine: #560f28;
+      --pink: #f7dfe5;
+      --header-height: 80px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+    body {
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  color: #000000;
+  background: #ffffff;
+  overflow-x: hidden;
+}
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    /* =========================
+       NAVIGACE – PC
+    ========================= */
+
+    .header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  height: var(--header-height);
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(86, 15, 40, 0.05);
+}
+
+    .nav-container {
+  max-width: 1300px;
+  height: 100%;
+  margin: auto;
+  padding: 0 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+    .social-links {
+      display: none;
+      align-items: center;
+      gap: 14px;
+      position: absolute;
+      left: 25px;
+    }
+
+    .social-links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      background: #f6dce3;
+      transition: transform 0.3s ease;
+    }
+
+    .social-links a:hover {
+      transform: translateY(-2px);
+    }
+
+    .social-links svg {
+      width: 22px;
+      height: 22px;
+      fill: var(--wine);
+    }
+
+    .nav-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+  list-style: none;
+}
+
+.nav-menu a {
+  position: relative;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  font-variant: normal;
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: 1px;
+  color: #000000;
+}
+
+    .nav-menu a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 1px;
+      background: var(--wine);
+      transition: width 0.3s ease;
+    }
+
+    .nav-menu a:hover::after {
+  width: 100%;
+}
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    /* =========================
+       HERO – PC
+    ========================= */
+
+    .hero {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 1;
+  height: auto;
+   background-image: url("hero-nove.webp");
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+    .hero-content {
+  position: relative;
+  z-index: 2;
+  width: 53%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 30px;
+  text-align: center;
+  top: 14px;
+}
+
+    .hero-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #a75b70;
+  margin-bottom: 25px;
+}
+
+.hero-eyebrow::before,
+.hero-eyebrow::after {
+  content: "";
+  width: 42px;
+  height: 1px;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+ .hero h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(43px, 3.5vw, 60px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+.hero h1 span {
+  display: block;
+  font-size: 1.15em;
+  font-weight: 400;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+    .hero-subtitle {
+  margin-top: 5px;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: clamp(21px, 1.6vw, 26px);
+  font-weight: 400;
+  line-height: 1.3;
+  color: #000000;
+}
+
+    .hero-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 15px 25px;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  border: 1px solid #171717;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.hero-btn-primary {
+  background: #171717;
+  color: #ffffff;
+}
+
+.hero-btn-primary:hover {
+  background: transparent;
+  color: #171717;
+}
+
+.hero-btn-secondary {
+  background: transparent;
+  color: #171717;
+}
+
+.hero-btn-secondary:hover {
+  background: #171717;
+  color: #ffffff;
+}
+
+
+/* =========================
+   VÝHODY STUDIA – PC
+========================= */
+
+.benefits {
+  position: relative;
+  z-index: 5;
+  max-width: 1350px;
+  margin: -20px auto 0;
+  padding: 0 25px 45px;
+  display: none;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.benefit-card {
+  background: rgba(255, 252, 253, 0.96);
+  padding: 10px 16px 15px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(86, 15, 40, 0.09);
+}
+
+.benefit-card img {
+  display: block;
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin: 0 auto 4px;
+}
+
+.benefit-card h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #000000;
+  margin-bottom: 4px;
+}
+
+.benefit-card p {
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.3;
+  color: #000000;
+}
+
+
+/* =========================
+   MOJE SLUŽBY – PC
+========================= */
+
+.services {
+  width: 100%;
+  padding: 110px 25px 50px;
+  background: #ffffff;
+}
+
+.services-hygiene {
+  margin: 35px auto 0;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #000000;
+  text-align: center;
+}
+
+.services-title {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 46px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #a75b70;
+  margin-bottom: 40px;
+}
+
+.section-subtitle::before,
+.section-subtitle::after {
+  content: "";
+  width: 42px;
+  height: 1px;
+  background: currentColor;
+}
+
+
+
+/* Seznam služeb */
+
+    .services .section-subtitle {
+  margin-bottom: 20px;
+}
+
+.services-intro {
+  max-width: 1000px;
+  margin: 0 auto 30px;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #000000;
+  text-align: center;
+}
+
+.services-list {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Řady služeb */
+
+.services-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* Jednotlivé karty */
+
+.service-card {
+  position: relative;
+  min-height: 290px;
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-image:
+  linear-gradient(
+    rgba(255, 255, 255, 0.70),
+    rgba(255, 255, 255, 0.80)
+  ),
+  var(--service-bg);
+  background-size: cover;
+  background-position: center;
+  border: 1px solid rgba(167, 91, 112, 0.35);
+  box-shadow: 0 6px 22px rgba(86, 15, 40, 0.06);
+}
+
+.service-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 29px;
+  font-weight: 400;
+  color: #000000;
+  margin-bottom: 18px;
+}
+
+.service-card p {
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #000000;
+  margin-bottom: 25px;
+}
+
+/* Cena a délka služby */
+
+.service-price {
+  margin-top: auto;
+  font-size: 23px;
+  font-weight: 600;
+  min-height: 29px;
+  color: #a75b70;
+}
+
+.service-duration {
+  font-size: 13px;
+  color: #000000;
+  margin-top: 6px;
+  min-height: 20px;
+}
+
+/* Tlačítko více o službě */
+
+.service-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 22px;
+  padding: 15px 5px 0;
+  background: transparent;
+  border: none;
+  border-top: 1px solid rgba(86, 15, 40, 0.22);
+  color: #000000;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.service-toggle::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.3s ease;
+}
+
+.service-toggle[aria-expanded="true"]::after {
+  transform: rotate(225deg);
+}
+
+.service-card.is-active {
+  border-color: #96556b;
+}
+
+/* Rozbalovací panel */
+
+.service-detail {
+  grid-column: 1 / -1;
+  background: #ffffff;
+  border: 1px solid rgba(86, 15, 40, 0.15);
+  padding: 35px 45px;
+  text-align: center;
+  animation: serviceDetailIn 0.35s ease;
+}
+
+.service-detail[hidden] {
+  display: none;
+}
+
+.service-detail h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: #000000;
+  margin-bottom: 18px;
+}
+
+.service-detail p {
+  max-width: 1000px;
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #000000;
+}
+
+@keyframes serviceDetailIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-detail {
+    animation: none;
+  }
+}
+
+/* =========================
+   GALERIE – PC
+========================= */
+
+.gallery {
+  width: 100%;
+  padding: 25px 25px 60px;
+  background: #ffffff;
+}
+
+.gallery-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+}
+
+.gallery-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 8 / 7;
+  object-fit: cover;
+  object-position: center bottom;
+}
+
+    .gallery-social-caption {
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #000000;
+  text-align: center;
+  margin-bottom: -15px;
+}
+    
+.gallery-social {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.gallery-social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 50px;
+  padding: 15px 25px;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  text-align: center;
+  border: 1px solid #171717;
+  transition: background 0.3s ease, color 0.3s ease;
+  width: 220px;
+}
+
+.gallery-social-btn svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.gallery-social-btn.facebook {
+  background: #171717;
+  color: #ffffff;
+}
+
+.gallery-social-btn.facebook:hover {
+  background: transparent;
+  color: #171717;
+}
+
+.gallery-social-btn.instagram {
+  background: transparent;
+  color: #171717;
+}
+
+.gallery-social-btn.instagram:hover {
+  background: #171717;
+  color: #ffffff;
+}
+
+
+/* =========================
+   O MNĚ – PC
+========================= */
+
+.about {
+  width: 100%;
+  padding: 55px 25px 60px;
+  background: #faf5f6;
+}
+
+.about-layout {
+  max-width: 950px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 225px 1fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: 288px;
+  object-fit: cover;
+  object-position: center 30%;
+  filter: brightness(0.93) saturate(0.90);
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-text {
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #000000;
+}
+
+.about-text p + p {
+  margin-top: 15px;
+}
+
+.about-quote {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.about-quote p {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #a75b70;
+}
+
+
+
+/* =========================
+   MOJE STUDIO – PC
+========================= */
+
+.studio {
+  width: 100%;
+  padding: 75px 25px 90px;
+  background: #ffffff;
+}
+
+.studio-layout {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.studio-info {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: start;
+  gap: 40px;
+}
+
+.studio-info-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.studio-info-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a75b70;
+}
+
+.studio-info-icon svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.studio-info-item h3 {
+  margin: 0 0 8px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #171717;
+}
+
+.studio-info-item p {
+  margin: 0;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #171717;
+}
+
+.studio-note {
+  margin: -5px 0 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-style: italic;
+  color: #a75b70;
+}
+
+.studio-map-btn,
+.studio-map-btn.reveal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 15px 25px;
+  background: transparent;
+  color: #171717;
+  border: 1px solid #171717;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition:
+  background 0.3s ease,
+  color 0.3s ease,
+  opacity 0.75s ease 0.3s,
+  translate 0.75s ease 0.3s;
+transition-delay: 0s, 0s, 0.3s, 0.3s;
+  margin-top: -15px;
+}
+
+.studio-map-btn:hover {
+  background: #171717;
+  color: #ffffff;
+}
+
+
+/* =========================
+   KONTAKTNÍ FOOTER – PC
+========================= */
+
+.site-footer {
+  position: relative;
+  margin-top: 25px;
+  padding: 35px 6% 15px;
+  background: #303030;
+  color: #ffffff;
+}
+
+.footer-wave {
+  display: none;
+}
+
+/* TŘI SLOUPCE */
+
+.footer-contact {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 45px;
+  align-items: start;
+}
+
+.footer-column {
+  min-width: 0;
+  padding: 10px 25px;
+}
+
+.footer-column:not(:last-child) {
+  border-right: 1px solid rgba(255,255,255,0.35);
+}
+
+.footer-column h3 {
+  margin: 0 0 18px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+.footer-column p {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0 0 14px;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ffffff;
+  overflow-wrap: anywhere;
+}
+
+.footer-icon {
+  width: 22px;
+  flex-shrink: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.footer-map-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  color: #ffffff;
+}
+
+.footer-column a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  text-decoration: underline;
+}
+
+.footer-indent {
+  padding-left: 34px;
+}
+
+/* SOCIÁLNÍ SÍTĚ */
+
+
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+}
+
+.footer-social a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-social svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  fill: #ffffff;
+}
+
+
+/* OTEVÍRACÍ DOBA A PLATBA */
+
+.footer-subheading {
+  margin-top: 22px !important;
+}
+
+
+/* TŘETÍ SLOUPEC – PODPIS */
+
+
+/* TŘETÍ SLOUPEC – OSOBNÍ VZKAZ */
+
+.footer-signature {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  align-self: stretch;
+}
+
+.footer-signature-text {
+  display: block !important;
+  margin: 0 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 40px !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+  line-height: 1.5;
+  color: #ffffff !important;
+   transform: translateY(-35px);
+}
+
+
+    /* =========================
+       TABLET
+    ========================= */
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+
+      :root {
+        --header-height: 65px;
+      }
+
+      .nav-container {
+        padding: 0 30px;
+      }
+
+      .nav-menu {
+        gap: 20px;
+      }
+
+      .nav-menu a {
+        font-size: 19px;
+      }
+
+      .hero {
+        height: 340px;
+        background-position: 55% center;
+      }
+
+      .hero-content {
+        width: 55%;
+        padding-top: 30px;
+      }
+
+      .hero h1 {
+        font-size: 43px;
+      }
+
+      .hero-subtitle {
+        font-size: 23px;
+        padding: 0 15px;
+      }
+    }
+
+    /* =========================
+       MOBIL
+    ========================= */
+
+    @media (max-width: 767px) {
+
+      :root {
+        --header-height: 62px;
+      }
+
+      .header {
+        position: relative;
+      }
+
+      .nav-container {
+        padding: 0 20px;
+      }
+
+      .social-links {
+        gap: 10px;
+      }
+
+      .social-links a {
+        width: 32px;
+        height: 32px;
+      }
+
+      .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 35px;
+        height: 35px;
+        z-index: 102;
+      }
+
+      .menu-toggle span {
+        display: block;
+        width: 100%;
+        height: 2px;
+        background: var(--wine);
+        transition: 0.3s ease;
+      }
+
+      .menu-toggle.active span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+      }
+
+      .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+      }
+
+      .menu-toggle.active span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+      }
+
+      .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 30px 20px 40px;
+        display: none;
+        flex-direction: column;
+        gap: 25px;
+        background: #fff7f9;
+        box-shadow: 0 12px 20px rgba(86, 15, 40, 0.08);
+      }
+
+      .nav-menu.open {
+        display: flex;
+      }
+
+      .nav-menu a {
+        font-size: 27px;
+      }
+
+      .hero {
+        height: 530px;
+        background-position: 64% center;
+      }
+
+      .hero-content {
+        width: 100%;
+        height: auto;
+        padding: 34px 15px 0;
+      }
+
+      .hero h1 {
+        font-size: clamp(39px, 10vw, 52px);
+      }
+
+      .hero-subtitle {
+        margin-top: 8px;
+        font-size: clamp(22px, 5.5vw, 27px);
+      }
+    }
+
+
+/* =========================
+   JEMNÉ ANIMACE WEBU
+========================= */
+
+.reveal {
+  opacity: 0;
+  translate: 0 25px;
+  transition:
+    opacity 0.75s ease,
+    translate 0.75s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Postupné zobrazování */
+.reveal-delay-1 {
+  transition-delay: 0.1s;
+}
+
+.reveal-delay-2 {
+  transition-delay: 0.2s;
+}
+
+.reveal-delay-3 {
+  transition-delay: 0.3s;
+}
+
+/* Respektování omezeného pohybu */
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+}
+
+/* TABLET – FOOTER 2 SLOUPCE + PODPIS */
+@media (min-width: 768px) and (max-width: 1100px) {
+
+  .footer-contact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 35px;
+    max-width: 750px;
+  }
+
+  .footer-column:nth-child(2) {
+    border-right: none;
+  }
+
+  .footer-signature {
+    grid-column: 1 / -1;
+    padding: 5px 0 15px;
+    border-right: none;
+    text-align: center;
+  }
+
+  .footer-signature-text {
+    font-size: 32px !important;
+    line-height: 1.4;
+    transform: none;
+  }
+
+}
+
+
+/* =========================================
+   MOBIL – KOMPLETNÍ RESPONZIVITA
+   do 767px
+========================================= */
+
+@media (max-width: 767px) {
+
+  :root {
+    --header-height: 62px;
+  }
+
+  html {
+    scroll-padding-top: 15px;
+  }
+
+  /* NAVIGACE */
+
+  .header {
+    position: relative;
+  }
+
+  .nav-container {
+    padding: 0 20px;
+    justify-content: flex-end;
+  }
+
+  .social-links {
+    left: 20px;
+    gap: 10px;
+  }
+
+  .social-links a {
+    width: 32px;
+    height: 32px;
+  }
+
+  .menu-toggle {
+    display: flex;
+    position: relative;
+    z-index: 102;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 30px 20px 40px;
+    display: none;
+    flex-direction: column;
+    gap: 24px;
+    background: #fff7f9;
+    box-shadow: 0 12px 20px rgba(86, 15, 40, 0.08);
+    z-index: 101;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-menu a {
+    font-size: 24px;
+  }
+
+  /* HERO */
+
+  .hero {
+    height: 530px;
+    aspect-ratio: auto;
+    background-size: cover;
+    background-position: 64% center;
+  }
+
+  .hero-content {
+    width: 100%;
+    height: auto;
+    padding: 35px 15px 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(35px, 9vw, 46px);
+  }
+
+  .hero-subtitle {
+    margin-top: 5px;
+    font-size: clamp(18px, 4.8vw, 23px);
+    padding: 0 8px;
+  }
+
+  /* VÝHODY STUDIA */
+
+  .benefits {
+    margin: -10px auto 0;
+    padding: 0 15px 55px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .benefit-card {
+    padding: 15px 10px 18px;
+  }
+
+  .benefit-card img {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 8px;
+  }
+
+  .benefit-card h2 {
+    font-size: 18px;
+    line-height: 1.2;
+  }
+
+  .benefit-card p {
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  /* NADPISY SEKCÍ */
+
+  .services-title {
+    font-size: clamp(28px, 7vw, 34px);
+    gap: 12px;
+    margin-bottom: 28px;
+    text-align: center;
+  }
+
+  .services-title::before,
+  .services-title::after {
+    width: 35px;
+    flex-shrink: 0;
+  }
+
+  /* MOJE SLUŽBY */
+
+  .services {
+    padding: 20px 18px 65px;
+  }
+
+  .services-list {
+    width: 100%;
+    max-width: 500px;
+    gap: 18px;
+  }
+
+  .service-card {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 18px 23px;
+    text-align: center;
+  }
+
+  .service-image {
+    width: 100%;
+    max-width: 260px;
+    height: 160px;
+    flex-shrink: 0;
+    overflow: hidden;
+  }
+
+  .service-content {
+    width: 100%;
+    flex: none;
+    min-width: 0;
+  }
+
+  .service-content h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+
+  .service-content p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .service-content p + p {
+    margin-top: 10px;
+  }
+
+  /* GALERIE */
+
+  .gallery {
+    padding: 20px 18px 70px;
+  }
+
+  .gallery-layout {
+    width: 100%;
+    max-width: 500px;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .gallery-grid {
+    width: 100%;
+    flex: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .gallery-grid img {
+    width: 100%;
+  }
+
+  .gallery-social {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .gallery-social-btn {
+    width: min(100%, 260px);
+    min-height: 52px;
+  }
+
+  /* O MNĚ */
+
+  .about {
+    padding: 20px 20px 75px;
+  }
+
+  .about-layout {
+    max-width: 500px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .about-photo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .about-photo img {
+    width: min(100%, 260px);
+    height: 320px;
+  }
+
+  .about-content {
+    gap: 25px;
+    min-width: 0;
+  }
+
+  .about-text {
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: center;
+  }
+
+  .about-text p + p {
+    margin-top: 18px;
+  }
+
+  .about-quote {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px 22px;
+  }
+
+  .about-quote p {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  .about-quote-mark {
+    top: -8px;
+    left: 8px;
+    font-size: 60px;
+  }
+
+  /* MOJE STUDIO */
+
+  .studio {
+    padding: 20px 20px 80px;
+  }
+
+  .studio-layout {
+    max-width: 500px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+  }
+
+  .studio-info {
+    gap: 24px;
+  }
+
+  .studio-info-item {
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  .studio-info-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 23px;
+  }
+
+  .studio-info-item h3 {
+    font-size: 21px;
+    margin-bottom: 7px;
+  }
+
+  .studio-info-item p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .studio-note {
+    margin: 0;
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .studio-photo {
+    width: min(100%, 300px);
+    height: 280px;
+    margin: 0 auto;
+  }
+
+  /* FOOTER */
+
+  .site-footer {
+    margin-top: 20px;
+    padding: 35px 25px 30px;
+  }
+
+  .footer-wave {
+    height: 45px;
+  }
+
+  .footer-contact {
+    max-width: 420px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .footer-column {
+    width: 100%;
+    padding: 15px 0 25px;
+    border-right: none !important;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+  }
+
+  .footer-column h3 {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .footer-column p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .footer-column:not(.footer-signature) > p {
+    justify-content: flex-start;
+  }
+
+  .footer-social {
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 20px;
+  }
+
+  .footer-social a {
+    font-size: 14px;
+  }
+
+  .footer-subheading {
+    margin-top: 25px !important;
+  }
+
+  .footer-signature {
+    grid-column: auto;
+    border-bottom: none;
+    padding: 15px 0 5px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .footer-signature-text {
+    font-size: 30px !important;
+    line-height: 1.4;
+    transform: none;
+    text-align: center;
+  }
+
+}
+
+/* EXTRA MALÉ MOBILY */
+
+@media (max-width: 360px) {
+
+  .benefits-grid {
+    gap: 9px;
+  }
+
+  .benefit-card {
+    padding: 12px 8px 15px;
+  }
+
+  .benefit-card h2 {
+    font-size: 16px;
+  }
+
+  .benefit-card p {
+    font-size: 11px;
+  }
+
+  .services-title::before,
+  .services-title::after {
+    width: 22px;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+  }
+
+  .footer-signature-text {
+    font-size: 27px !important;
+  }
+
+}
+    /* MOBIL – STÁLÁ NAVIGACE PŘI SCROLLOVÁNÍ */
+@media (max-width: 767px) {
+
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+  html {
+    scroll-padding-top: 80px;
+  }
+
+}
+    /* MOBIL – ZÁKAZ SCROLLU PŘI OTEVŘENÉM MENU */
+@media (max-width: 767px) {
+
+  body.menu-open {
+    overflow: hidden;
+  }
+
+}
+  /* MOBIL – VELIKOST NADPISU KONTAKT */
+@media (max-width: 767px) {
+
+  .footer-column h3 {
+    font-size: 23px;
+  }
+
+}
+  /* MOBIL – IKONA HODIN */
+@media (max-width: 767px) {
+
+  .footer-clock {
+    font-size: 35px;
+    line-height: 1;
+  }
+
+}
+    /* MOBIL – ODSAZENÍ KONTAKTNÍCH ÚDAJŮ */
+@media (max-width: 767px) {
+
+  .footer-column:not(.footer-signature) > p,
+  .footer-social {
+    padding-left: 50px;
+  }
+
+}
+    /* MOBIL – FOTKA POD NADPISEM MOJE STUDIO */
+@media (max-width: 767px) {
+
+  .studio-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .studio-photo {
+    order: -1;
+    width: 220px;
+    height: 220px;
+    margin: 0 auto;
+  }
+
+  .studio-info {
+    order: 1;
+    width: 100%;
+  }
+
+}
+    /* MOBIL – MENŠÍ FOTKA V SEKCI O MNĚ */
+@media (max-width: 767px) {
+
+  .about-photo img {
+    width: 210px;
+    height: 260px;
+  }
+
+}
+    /* MOBIL – FOTKY SLUŽEB BEZ ZOOMU */
+@media (max-width: 767px) {
+
+  .service-image {
+    height: 160px;
+    background: #f9e8ec;
+  }
+
+  .service-image img {
+    object-fit: contain;
+    object-position: center;
+  }
+
+}
+
+   /* MOBIL – DOLADĚNÍ HODIN V KONTAKTU */
+@media (max-width: 767px) {
+
+  .footer-hours {
+    align-items: center;
+  }
+
+  .footer-hours .footer-clock {
+    position: relative;
+    top: -2px;
+    font-size: 26px;
+    line-height: 1;
+  }
+
+}
+    /* MOBIL – RÁMEČKY PODLE POMĚRU FOTEK */
+@media (max-width: 767px) {
+
+  .service-image {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    background: transparent;
+    overflow: hidden;
+  }
+
+  .service-image img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: 160px;
+    object-fit: contain;
+  }
+
+}
+    /* MOBIL – POSUN VÝŘEZU HERO DOPRAVA */
+@media (max-width: 767px) {
+
+  .hero {
+    background-position: 85% center;
+  }
+
+}
+    /* =========================
+   TABLET – HERO SEKCE
+========================= */
+
+@media (min-width: 768px) and (max-width: 1100px) {
+
+  .hero {
+    height: auto;
+    aspect-ratio: 3 / 1;
+    background-size: 100% 100%;
+    background-position: center;
+  }
+
+  .hero-content {
+    width: 53%;
+    height: 100%;
+    padding: 0 10px;
+    top: 0;
+  }
+
+  .hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    gap: 8px;
+    margin-bottom: 15px;
+  }
+
+  .hero-eyebrow::before,
+  .hero-eyebrow::after {
+    width: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(26px, 3.5vw, 38px);
+  }
+
+  .hero h1 span {
+    margin-top: 5px;
+    margin-bottom: 12px;
+  }
+
+  .hero-subtitle {
+    font-size: clamp(13px, 1.65vw, 18px);
+    padding: 0;
+    margin-top: 0;
+  }
+
+  .hero-buttons {
+    gap: 10px;
+    margin-top: 18px;
+  }
+
+  .hero-btn {
+    min-height: 36px;
+    padding: 10px 15px;
+    font-size: 10px;
+    letter-spacing: 0.6px;
+  }
+
+}
+    /* =========================================
+   MOBIL – NOVÝ DESIGN – KOMPLETNÍ RESPONZIVITA
+   Pouze do 767px
+========================================= */
+
+@media (max-width: 767px) {
+
+  /* =========================
+     ZÁKLADNÍ NASTAVENÍ
+  ========================= */
+
+  :root {
+    --header-height: 60px;
+  }
+
+  html {
+    scroll-padding-top: 75px;
+  }
+
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  main {
+    width: 100%;
+    min-width: 0;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+
+  /* =========================
+     NAVIGACE
+  ========================= */
+
+  .header {
+    position: sticky;
+    top: 0;
+    height: var(--header-height);
+    z-index: 1000;
+    background: #ffffff;
+  }
+
+  .nav-container {
+    padding: 0 20px;
+    justify-content: flex-end;
+  }
+
+  .social-links {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+    width: 28px;
+    height: 44px;
+    gap: 5px;
+  }
+
+  .menu-toggle span {
+    background: #171717;
+    height: 2px;
+  }
+
+  .nav-menu {
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: calc(100dvh - 60px);
+    overflow-y: auto;
+    padding: 25px 20px 35px;
+    background: #ffffff;
+    gap: 0;
+  }
+
+  .nav-menu li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-menu a {
+    display: block;
+    padding: 14px 0;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+  }
+
+  .nav-menu a::after {
+    display: none;
+  }
+
+  body.menu-open {
+    overflow: hidden;
+  }
+
+
+  /* =========================
+     HERO SEKCE
+  ========================= */
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    background: #ffffff;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: "";
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background-image: url("hero-nove.webp");
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+  }
+
+  .hero-content {
+    position: relative;
+    top: 0;
+    width: 100%;
+    height: auto;
+    padding: 30px 18px 35px;
+    text-align: center;
+  }
+
+  .hero-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.4px;
+    line-height: 1.6;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .hero-eyebrow::before,
+  .hero-eyebrow::after {
+    width: 18px;
+    flex-shrink: 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(27px, 7.5vw, 42px);
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+  }
+
+  .hero h1 span {
+  font-size: clamp(32px, 10.5vw, 48px);
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+  .hero-subtitle {
+    max-width: 340px;
+    padding: 0;
+    margin-top: 0;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .hero-buttons {
+    width: 100%;
+    max-width: 320px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 24px;
+  }
+
+  .hero-btn {
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 15px;
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+
+  /* =========================
+     VÝHODY – ZŮSTÁVAJÍ SKRYTÉ
+  ========================= */
+
+  .benefits {
+    display: none;
+  }
+
+
+  /* =========================
+     NADPISY VŠECH SEKCÍ
+  ========================= */
+
+  .services-title {
+    font-size: clamp(29px, 8vw, 36px);
+    line-height: 1.2;
+    letter-spacing: 0;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .section-subtitle {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+    gap: 10px;
+    margin-bottom: 28px;
+    text-align: center;
+  }
+
+  .section-subtitle::before,
+  .section-subtitle::after {
+    width: 24px;
+    flex-shrink: 0;
+  }
+
+
+  /* =========================
+     MOJE SLUŽBY
+  ========================= */
+
+  .services {
+    padding: 35px 18px 30px;
+  }
+
+  .services .section-subtitle {
+    margin-bottom: 18px;
+  }
+
+  .services-intro {
+    max-width: 500px;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+  }
+
+  .services-list {
+    width: 100%;
+    max-width: 500px;
+    gap: 15px;
+  }
+
+  .services-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+    width: 100%;
+  }
+
+  .service-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 265px;
+    height: auto;
+    padding: 25px 20px 20px;
+    gap: 0;
+    align-items: center;
+    text-align: center;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .service-card h3 {
+    font-size: 27px;
+    line-height: 1.25;
+    margin-bottom: 14px;
+  }
+
+  .service-card p {
+    font-size: 14px;
+    line-height: 1.65;
+    margin-bottom: 20px;
+  }
+
+  .service-price {
+    font-size: 22px;
+    min-height: 0;
+    margin-top: auto;
+  }
+
+  .service-duration {
+    font-size: 12px;
+    min-height: 0;
+    margin-top: 5px;
+  }
+
+  .service-price:empty,
+  .service-duration:empty {
+    display: none;
+  }
+
+  .service-toggle {
+    font-size: 13px;
+    margin-top: 18px;
+    padding: 14px 5px 5px;
+    min-height: 44px;
+  }
+
+
+  /* DETAILY SLUŽEB PŘÍMO POD KARTAMI */
+
+  .services-row > .service-card:nth-child(1) {
+    order: 1;
+  }
+
+  .services-row > .service-card:nth-child(2) {
+    order: 3;
+  }
+
+  .services-row > .service-card:nth-child(3) {
+    order: 5;
+  }
+
+  #detail-manikura,
+  #detail-shine {
+    order: 2;
+  }
+
+  #detail-spa,
+  #detail-shellac {
+    order: 4;
+  }
+
+  #detail-modelaz,
+  #detail-ibx {
+    order: 6;
+  }
+
+  .service-detail {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+    padding: 25px 18px;
+    margin-top: -15px;
+  }
+
+  .service-detail[hidden] {
+    display: none;
+  }
+
+  .service-detail h3 {
+    font-size: 24px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+  }
+
+  .service-detail p {
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: break-word;
+  }
+
+  .services-hygiene {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 25px;
+  }
+
+
+  /* =========================
+     GALERIE
+  ========================= */
+
+  .gallery {
+    padding: 30px 18px 45px;
+  }
+
+  .gallery-layout {
+    width: 100%;
+    max-width: 500px;
+    gap: 20px;
+  }
+
+  .gallery-grid {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .gallery-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 8 / 7;
+    object-fit: cover;
+    object-position: center bottom;
+  }
+
+  .gallery-social-caption {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 -8px;
+    text-align: center;
+  }
+
+  .gallery-social {
+    width: 100%;
+    max-width: 400px;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .gallery-social-btn {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    min-height: 46px;
+    padding: 12px 8px;
+    font-size: 10px;
+    letter-spacing: 0.6px;
+    gap: 8px;
+  }
+
+  .gallery-social-btn svg {
+    width: 17px;
+    height: 17px;
+  }
+
+
+  /* =========================
+     O MNĚ
+  ========================= */
+
+  .about {
+    padding: 40px 20px 45px;
+    background: #faf5f6;
+  }
+
+  .about-layout {
+    width: 100%;
+    max-width: 500px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .about-photo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .about-photo img {
+    width: min(100%, 190px);
+    height: auto;
+    aspect-ratio: 225 / 288;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+
+  .about-content {
+    width: 100%;
+    min-width: 0;
+    gap: 20px;
+  }
+
+  .about-text {
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: center;
+  }
+
+  .about-text p + p {
+    margin-top: 15px;
+  }
+
+  .about-quote {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  .about-quote p {
+    font-size: 19px;
+    line-height: 1.6;
+  }
+
+
+  /* =========================
+     MOJE STUDIO
+  ========================= */
+
+  .studio {
+    padding: 45px 20px 45px;
+  }
+
+  .studio-layout {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px;
+    gap: 25px;
+  }
+
+  .studio-info {
+    order: 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .studio-info-item {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .studio-info-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .studio-info-item h3 {
+    font-size: 23px;
+    line-height: 1.3;
+    margin-bottom: 8px;
+  }
+
+  .studio-info-item p {
+    max-width: 350px;
+    margin: 0 auto;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .studio-note {
+    margin: 0;
+    font-size: 22px;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .studio-map-btn,
+  .studio-map-btn.reveal {
+    width: min(100%, 260px);
+    min-height: 46px;
+    margin-top: -10px;
+    padding: 12px 18px;
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+
+  /* =========================
+     KONTAKT A FOOTER
+  ========================= */
+
+  .site-footer {
+    margin-top: 0;
+    padding: 30px 20px 25px;
+    background: #303030;
+  }
+
+  .footer-wave {
+    display: none;
+  }
+
+  .footer-contact {
+    width: 100%;
+    max-width: 350px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .footer-column {
+    width: 100%;
+    min-width: 0;
+    padding: 5px 0 22px;
+    border-right: none !important;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+  }
+
+  .footer-column h3 {
+    font-size: 24px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+    text-align: center;
+  }
+
+  .footer-column p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    gap: 10px;
+  }
+
+  .footer-column:not(.footer-signature) > p,
+  .footer-social {
+    padding-left: 0;
+    width: min(100%, 265px);
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .footer-column a {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-social {
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 18px;
+  }
+
+  .footer-social a {
+    font-size: 14px;
+    gap: 10px;
+  }
+
+  .footer-icon,
+  .footer-map-icon,
+  .footer-social svg {
+    width: 22px;
+    flex-shrink: 0;
+  }
+
+  .footer-subheading {
+    margin-top: 25px !important;
+  }
+
+  .footer-signature {
+    grid-column: auto;
+    padding: 0;
+    border-bottom: none;
+    text-align: center;
+  }
+
+  .footer-signature-text {
+    font-size: 29px !important;
+    line-height: 1.4;
+    transform: none;
+    text-align: center;
+  }
+
+}
+
+
+/* =========================================
+   EXTRA MALÉ MOBILY – DO 360px
+========================================= */
+
+@media (max-width: 360px) {
+
+  .hero-content {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .hero-eyebrow {
+    font-size: 8px;
+    letter-spacing: 1px;
+    gap: 6px;
+  }
+
+  .hero-eyebrow::before,
+  .hero-eyebrow::after {
+    width: 12px;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+  }
+
+  .section-subtitle {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .section-subtitle::before,
+  .section-subtitle::after {
+    width: 16px;
+  }
+
+  .services,
+  .gallery,
+  .about,
+  .studio {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .service-card h3 {
+    font-size: 24px;
+  }
+
+  .gallery-social-btn {
+    font-size: 9px;
+    gap: 6px;
+  }
+
+  .footer-signature-text {
+    font-size: 26px !important;
+  }
+
+}
+
+    /* =========================
+   MOBIL – DOLADĚNÍ FOOTERU
+========================= */
+
+@media (max-width: 767px) {
+
+  .footer-column {
+    text-align: center;
+  }
+
+  .footer-column p {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-column:not(.footer-signature) > p,
+.footer-social {
+  width: 100%;
+  padding: 0;
+  justify-content: center;
+  align-items: center;
+}
+
+  .footer-social {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .footer-social a {
+    justify-content: center;
+  }
+
+  .footer-signature-text {
+    font-size: 26px !important;
+  }
+
+}
+
+
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================
+       HLAVIČKA A MENU
+  ========================= -->
+
+  <header class="header">
+
+    <nav class="nav-container" aria-label="Hlavní navigace">
+
+      <div class="social-links">
+
+        <!-- FACEBOOK -->
+<a href="https://www.facebook.com/www.studioivana.cz/"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.62.77-1.62 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0 0 22 12z"/>
+          </svg>
+        </a>
+
+        <!-- INSTAGRAM -->
+<a href="https://www.instagram.com/ivana_peckova/"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Instagram">
+          
+<svg viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z"/>
+</svg>
+
+        </a>
+
+      </div>
+
+      <!-- HAMBURGER -->
+      <button class="menu-toggle"
+              type="button"
+              aria-label="Otevřít menu"
+              aria-expanded="false"
+              aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- NAVIGACE -->
+      <ul class="nav-menu" id="nav-menu">
+  <li><a href="#domu" class="active">Domů</a></li>
+  <li><a href="#sluzby">Služby</a></li>
+  <li><a href="#galerie">Galerie</a></li>
+  <li><a href="#omne">O mně</a></li>
+  <li><a href="#studio">Studio</a></li>
+  <li><a href="#kontakt">Kontakt</a></li>
+</ul>
+
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- =========================
+         HERO SEKCE
+    ========================= -->
+
+    <section class="hero" id="domu">
+
+     <div class="hero-content">
+
+  <p class="hero-eyebrow">Profesionální manikúra a design</p>
+
+  <h1>
+    Nehtové studio
+    <span>Ivana Pěčková</span>
+  </h1>
+
+  <p class="hero-subtitle">
+    Precizní péče o vaše ruce a nehty v Přerově.
+  </p>
+
+       <div class="hero-buttons">
+  <a href="#kontakt" class="hero-btn hero-btn-primary">
+    Objednat se
+  </a>
+
+  <a href="#sluzby" class="hero-btn hero-btn-secondary">
+    Prohlédnout služby
+  </a>
+</div>
+
+</div>
+
+    </section>
+
+<!-- VÝHODY STUDIA -->
+<section class="benefits">
+
+  <div class="benefits-grid">
+
+    <div class="benefit-card">
+      <img src="hygiena.webp" alt="" loading="lazy">
+      <h2>Hygiena</h2>
+      <p>
+        Čistota a hygiena jsou samozřejmou součástí každého ošetření.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <img src="profesionalita.webp" alt="" loading="lazy">
+      <h2>Profesionalita</h2>
+      <p>
+        Ke každé práci přistupuji s maximální pečlivostí.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <img src="osobni-pristup.webp" alt="" loading="lazy">
+      <h2>Osobní přístup</h2>
+      <p>
+        Vždy vám věnuji svůj čas a plnou pozornost.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <img src="premiove-materialy.webp" alt="" loading="lazy">
+      <h2>Kvalita</h2>
+      <p>
+        Pracuji s vybranými kvalitními značkami.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     MOJE SLUŽBY
+========================= -->
+
+<section class="services" id="sluzby">
+
+  <h2 class="services-title">Moje služby</h2>
+  <p class="section-subtitle">Péče o ruce a nehty</p>
+
+  <p class="services-intro">
+  Společně můžeme vybrat techniku vhodnou právě pro vás. Pro přirozeně upravený vzhled, který bude vašim nehtům slušet.
+</p>
+
+  <div class="services-list">
+
+    <!-- PRVNÍ ŘADA -->
+
+    <div class="services-row">
+
+      <article class="service-card" style="--service-bg: url('klasika.webp');">
+        <h3>Klasická manikúra</h3>
+        <p>Komplexní péče o přírodní nehty a pokožku rukou.</p>
+        <div class="service-price">od 600 Kč</div>
+        <div class="service-duration">60 minut</div>
+        <button class="service-toggle" type="button" aria-expanded="false" aria-controls="detail-manikura">
+          Více o službě
+        </button>
+      </article>
+
+      <article class="service-card" style="--service-bg: url('wellness.webp');">
+        <h3>SPA rituál rukou</h3>
+        <p>Olejový peeling, hřejivý parafínový zábal a uvolňující masáž rukou.</p>
+        <div class="service-price">590 Kč</div>
+        <div class="service-duration">35 minut</div>
+        <button class="service-toggle" type="button" aria-expanded="false" aria-controls="detail-spa">
+          Více o službě
+        </button>
+      </article>
+
+      <article class="service-card" style="--service-bg: url('modelaz.webp');">
+        <h3>Modeláž nehtů</h3>
+        <p>Pevná a odolná aplikace na přírodní nehty s lehkým prodloužením.</p>
+        <div class="service-price">od 1 200 Kč</div>
+        <div class="service-duration">Doplnění od 900 Kč</div>
+        <button class="service-toggle" type="button" aria-expanded="false" aria-controls="detail-modelaz">
+          Více o službě
+        </button>
+      </article>
+
+      <!-- DETAILY PRVNÍ ŘADY -->
+
+      <div class="service-detail" id="detail-manikura" hidden>
+        <h3>Klasická manikúra</h3>
+        <p>Dezinfekce, analýza nehtů a pokožky, odstranění kutikuly, úprava tvaru nehtů, výživa nehtů, aplikace krému.</p>
+
+      </div>
+
+      <div class="service-detail" id="detail-spa" hidden>
+        <h3>SPA rituál rukou</h3>
+        <p>Olejový peeling, hřejivý parafínový zábal, uvolňující masáž rukou. Vhodný samostatně, ale i jako doplňková služba k manikúře, gellaku nebo modeláži nehtů.</p>
+
+      </div>
+
+      <div class="service-detail" id="detail-modelaz" hidden>
+        <h3>Modeláž nehtů</h3>
+        <p>Pevná a odolná aplikace na přírodní nehty s lehkým prodloužením. Doporučuji na nehty slabé a lámavé. Na pravidelné doplnění se chodí cca po 3–4 týdnech. Cena od 1 200 Kč podle délky trvání a náročnosti (zahrnuje manikúru a výživu). Doplnění gelových nehtů od 900 Kč dle délky nehtů a náročnosti.</p>
+
+      </div>
+
+    </div>
+
+    <!-- DRUHÁ ŘADA -->
+
+    <div class="services-row">
+
+      <article class="service-card" style="--service-bg: url('pshine.webp');">
+        <h3>P-Shine manikúra</h3>
+        <p>Japonská manikúra pro výživu, regeneraci a přirozený lesk nehtů.</p>
+        <div class="service-price">750 Kč</div>
+        <div class="service-duration">60 minut</div>
+        <button class="service-toggle" type="button" aria-expanded="false" aria-controls="detail-shine">
+          Více o službě
+        </button>
+      </article>
+
+      <article class="service-card" style="--service-bg: url('cnd.webp');">
+        <h3>Shellac CND</h3>
+        <p>Originální systém kombinující výhody klasického laku a gelu.</p>
+        <div class="service-price">750 Kč</div>
+        <div class="service-duration">60 minut</div>
+        <button class="service-toggle" type="button" aria-expanded="false" aria-controls="detail-shellac">
+          Více o službě
+        </button>
+      </article>
+
+      <article class="service-card" style="--service-bg: url('ibx.webp');">
+        <h3>IBX systém</h3>
+        <p>Vnitřní obnova a regenerace přírodních nehtů s dlouhodobým efektem.</p>
+        <div class="service-price"></div>
+        <div class="service-duration"></div>
+        <button class="service-toggle" type="button" aria-expanded="false" aria-controls="detail-ibx">
+          Více o službě
+        </button>
+      </article>
+
+      <!-- DETAILY DRUHÉ ŘADY -->
+
+      <div class="service-detail" id="detail-shine" hidden>
+        <h3>P-Shine manikúra</h3>
+        <p>Japonská manikúra je péče, výživa, regenerace a nejen úprava zaměřená na vyhlazení a zdravý lesk. Využívá čistě přírodní složky, jako jsou včelí vosk, jojobový a bambucký olej, výtažky z mořských řas a oxid křemičitý, které se zaleští přímo do povrchu nehtu a vytvoří ochranný film. Je ideální pro toho, kdo má matné, zažloutlé nehty, kdo touží po přirozeně krásných a zdravě vypadajících nehtech. Tvoje nehty budou krásně lesklé jako sklo, odolné a hladké a budou zdravě růst. Po několika návštěvách uvidíš viditelnou změnu. Aplikovat ideálně 1× za 2–3 týdny. Zahrnuje úpravu kutikuly.</p>
+
+      </div>
+
+      <div class="service-detail" id="detail-shellac" hidden>
+        <h3>Shellac CND</h3>
+        <p>Originální systém CND Shellac je lak, který kombinuje výhody klasického laku a gelu. K jeho vytvrzení se používá LED lampa. Vaše nehty tak vydrží bez poškození krásně nalakované a lesklé, což vám zajistí nošení po dobu dvou až tří týdnů. Díky šetrnému složení odstraňovače nedojde k sebemenšímu oslabení nehtů. Zahrnuje manikúru. (sundání aplikace 100 Kč).
+<br><br>
+<strong>V mém salonu se můžete spolehnout na profesionální aplikaci podloženou certifikací CND SHELLAC.</strong></p>
+
+      </div>
+
+      <div class="service-detail" id="detail-ibx" hidden>
+        <h3>IBX systém</h3>
+        <p>Vnitřní obnova přírodních nehtů s dlouhodobým efektem. Jsou chvíle, kdy nehet potřebuje víc než jen povrchové zpevnění. IBX™ pracuje uvnitř nehtové ploténky a postupně ji obnovuje tak, aby působila zdravě, pevně a přirozeně už na první pohled. Materiál proniká do struktury nehtu, vyrovnává drobné trhliny a stabilizuje oslabená místa bez vytváření povrchové vrstvy. Je ideální pro oslabené, třepící se nebo poškozené nehty.</p>
+
+      </div>
+
+        </div>
+
+  </div>
+
+  <p class="services-hygiene">
+    Čistota a hygiena jsou samozřejmou součástí každého ošetření.
+  </p>
+
+</section>
+
+
+<!-- =========================
+     GALERIE
+========================= -->
+
+<section class="gallery" id="galerie">
+
+  <h2 class="services-title">Galerie</h2>
+<p class="section-subtitle">Ukázky mé práce</p>
+
+  <div class="gallery-layout">
+
+    <div class="gallery-grid">
+  <img src="galerien1.webp" alt="Ukázka manikúry 1" loading="lazy">
+  <img src="galerien2.webp" alt="Ukázka manikúry 2" loading="lazy">
+  <img src="galerien3.webp" alt="Ukázka manikúry 3" loading="lazy">
+  <img src="galerien4.webp" alt="Ukázka manikúry 4" loading="lazy">
+  <img src="galerien5.webp" alt="Ukázka manikúry 5" loading="lazy">
+  <img src="galerien6.webp" alt="Ukázka manikúry 6" loading="lazy">
+</div>
+
+   <p class="gallery-social-caption">
+  Více ukázek mé práce na sociálních sítích
+</p>
+
+<div class="gallery-social">
+
+      <a href="https://www.facebook.com/www.studioivana.cz/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="gallery-social-btn facebook">
+        Facebook
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.62.77-1.62 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0 0 22 12z"/>
+        </svg>
+      </a>
+
+      
+<a href="https://www.instagram.com/ivana_peckova/"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="gallery-social-btn instagram">
+  Instagram
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <rect x="2" y="2" width="20" height="20" rx="5"
+          fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="12" cy="12" r="4"
+            fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+  </svg>
+</a>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     O MNĚ
+========================= -->
+
+<section class="about" id="omne">
+
+  <h2 class="services-title">O mně</h2>
+<p class="section-subtitle">Vášeň pro krásné nehty</p>
+
+  <div class="about-layout">
+
+    <div class="about-photo">
+      <img src="ivana.peckova.webp"
+           alt="Ivana Pěčková – nehtové studio"
+           loading="lazy">
+    </div>
+
+    <div class="about-content">
+
+  <div class="about-text">
+        <p>
+          Ve svém salonu vám nabízím profesionální péči o vaše ruce a nehty,
+          skutečnou kvalitu v příjemném prostředí mého
+          studia. Nechte se hýčkat v rukou profesionálky s dlouholetou praxí. Ke každé práci přistupuji s maximální pečlivostí.
+        </p>
+        
+
+        <p>
+          Pracuji výhradně s prvotřídními, certifikovanými
+          a zdravotně nezávadnými materiály světových značek. Při výběru vhodné úpravy nehtů zohledňuji jejich aktuální stav i vaše přání.
+        </p>
+      </div>
+
+      <div class="about-quote">
+        <p>
+          Miluji svoji práci. Vše dělám s láskou
+          a pečlivostí. Moje největší radost
+          je vaše spokojenost.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================
+     MOJE STUDIO
+========================= -->
+
+<section class="studio" id="studio">
+
+  <h2 class="services-title">Moje studio</h2>
+  <p class="section-subtitle">Místo pro váš odpočinek</p>
+
+  <div class="studio-layout">
+
+    <div class="studio-info">
+
+      <div class="studio-info-item">
+
+        <div class="studio-info-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+
+        <div>
+          <h3>Kde studio najdete</h3>
+          <p>
+            Nehtové studio se nachází v nebytových
+            prostorách domu Trávník 31 v Přerově.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="studio-info-item">
+
+        <div class="studio-info-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 21h18"/>
+            <path d="M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"/>
+            <path d="M6 3l8 3v15"/>
+            <path d="M11 12v2"/>
+          </svg>
+        </div>
+
+        <div>
+          <h3>Jak se dostanete dovnitř</h3>
+          <p>
+            Projděte podchodem pod domem a zahněte
+            vpravo za roh. Vchod do studia je naproti
+            třídě 17. listopadu.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="studio-info-item">
+
+        <div class="studio-info-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18"/>
+            <path d="M9 17V7h4a3 3 0 0 1 0 6H9"/>
+          </svg>
+        </div>
+
+        <div>
+          <h3>Parkování</h3>
+          <p>
+            Zaparkovat můžete přímo na třídě
+            17. listopadu u zdravotního střediska.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <p class="studio-note">Volejte, navedu vás.</p>
+
+    <a class="studio-map-btn"
+       href="https://maps.app.goo.gl/DLJSrEgdVq9FLPon9"
+       target="_blank"
+       rel="noopener noreferrer">
+      Zobrazit na mapě
+    </a>
+
+  </div>
+
+</section>
+
+
+
+
+    </main>
+
+<!-- =========================
+     KONTAKTNÍ FOOTER
+========================= -->
+
+<footer class="site-footer" id="kontakt">
+
+  <svg class="footer-wave"
+       viewBox="0 0 1440 90"
+       preserveAspectRatio="none"
+       aria-hidden="true">
+    <path d="M0,45
+             C120,85 240,5 360,45
+             S600,85 720,45
+             S960,5 1080,45
+             S1320,85 1440,45
+             L1440,90 L0,90 Z"
+          fill="currentColor"/>
+  </svg>
+
+  <div class="footer-contact">
+
+    <!-- 1. SLOUPEC – KONTAKTY -->
+    <div class="footer-column">
+
+      <h3>Kontakt</h3>
+
+      <p>
+        <span class="footer-icon">☎</span>
+        <a href="tel:+420608863330">+420 608 863 330</a>
+      </p>
+
+      <p>
+        <span class="footer-icon">✉</span>
+        <a href="mailto:ivanapeckova@seznam.cz">
+          ivanapeckova@seznam.cz
+        </a>
+      </p>
+
+<p>
+  
+<svg class="footer-map-icon"
+     viewBox="0 0 24 24"
+     fill="none"
+     stroke="currentColor"
+     stroke-width="2"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     aria-hidden="true">
+  <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+  <circle cx="12" cy="10" r="2.5"/>
+</svg>
+
+  <a href="https://maps.app.goo.gl/qW3qBEYazHEaAgK28"
+     target="_blank"
+     rel="noopener noreferrer">
+    Trávník 31, 750 02 Přerov
+  </a>
+</p>
+
+      
+<div class="footer-social">
+
+  <a href="https://www.facebook.com/www.studioivana.cz/"
+     target="_blank"
+     rel="noopener noreferrer">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.62.77-1.62 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0 0 22 12z"/>
+    </svg>
+
+    <span>Facebook</span>
+  </a>
+
+  <a href="https://www.instagram.com/ivana_peckova/"
+     target="_blank"
+     rel="noopener noreferrer">
+
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 1 3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z"/>
+    </svg>
+
+    <span>Instagram</span>
+  </a>
+
+</div>
+
+
+    </div>
+
+    
+<!-- 2. SLOUPEC – INFORMACE -->
+<div class="footer-column">
+
+  <h3>Otevírací doba</h3>
+
+  <p class="footer-hours">
+  <span class="footer-icon footer-clock">◷</span>
+  Dle objednávek
+</p>
+
+  <h3 class="footer-subheading">Možnosti platby</h3>
+
+  <p>
+    <span class="footer-icon">▣</span>
+    Hotově nebo QR kódem
+  </p>
+
+</div>
+
+
+    
+
+<!-- 3. SLOUPEC – OSOBNÍ VZKAZ -->
+<div class="footer-column footer-signature">
+
+  <p class="footer-signature-text">
+    Těším se na vaši návštěvu.
+  </p>
+
+</div>
+
+
+
+  </div>
+
+</footer>
+
+
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navMenu = document.querySelector(".nav-menu");
+
+    function closeMenu() {
+  navMenu.classList.remove("open");
+  menuToggle.classList.remove("active");
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.setAttribute("aria-label", "Otevřít menu");
+
+  document.body.classList.remove("menu-open");
+}
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navMenu.classList.toggle("open");
+
+  menuToggle.classList.toggle("active", isOpen);
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+  menuToggle.setAttribute(
+    "aria-label",
+    isOpen ? "Zavřít menu" : "Otevřít menu"
+  );
+
+  document.body.classList.toggle("menu-open", isOpen);
+});
+
+    navMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        closeMenu();
+      }
+    });
+
+
+/* =========================
+   ANIMACE PŘI SCROLLOVÁNÍ
+========================= */
+
+const revealSelectors = [
+  ".hero h1",
+  ".hero-subtitle",
+  ".benefit-card",
+  ".services-title",
+  ".service-card",
+  ".gallery-grid img",
+  ".gallery-social",
+  ".about-photo",
+  ".about-text",
+  ".about-quote",
+  ".studio-info-item",
+  ".studio-note",
+  ".studio-map-btn",
+  ".footer-column"
+];
+
+const revealElements = document.querySelectorAll(
+  revealSelectors.join(", ")
+);
+
+revealElements.forEach((element, index) => {
+  element.classList.add("reveal");
+
+  const siblings = Array.from(element.parentElement.children);
+  const position = siblings.indexOf(element);
+
+  if (position > 0) {
+    element.classList.add(
+      "reveal-delay-" + Math.min(position, 3)
+    );
+  }
+});
+
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.08,
+      rootMargin: "0px 0px 30px 0px"
+    }
+  );
+
+  revealElements.forEach(element => {
+    revealObserver.observe(element);
+  });
+} else {
+  revealElements.forEach(element => {
+    element.classList.add("visible");
+  });
+}
+
+    /* =========================
+   ROZBALOVACÍ DETAILY SLUŽEB
+========================= */
+
+const serviceButtons = document.querySelectorAll(".service-toggle");
+const serviceDetails = document.querySelectorAll(".service-detail");
+const serviceCloseButtons = document.querySelectorAll(".service-close");
+
+function closeServiceDetails() {
+  serviceDetails.forEach(detail => {
+    detail.hidden = true;
+  });
+
+  serviceButtons.forEach(button => {
+    button.setAttribute("aria-expanded", "false");
+    button.textContent = "Více o službě";
+    button.closest(".service-card").classList.remove("is-active");
+  });
+}
+
+serviceButtons.forEach(button => {
+  button.addEventListener("click", () => {
+
+    const detail = document.getElementById(
+      button.getAttribute("aria-controls")
+    );
+
+    const wasOpen = button.getAttribute("aria-expanded") === "true";
+
+    closeServiceDetails();
+
+    if (!wasOpen) {
+      detail.hidden = false;
+      button.setAttribute("aria-expanded", "true");
+      button.textContent = "Zavřít popis";
+      button.closest(".service-card").classList.add("is-active");
+    }
+
+  });
+});
+
+serviceCloseButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    const detail = button.closest(".service-detail");
+
+    const opener = document.querySelector(
+      `.service-toggle[aria-controls="${detail.id}"]`
+    );
+
+    closeServiceDetails();
+
+    if (opener) {
+      opener.focus({ preventScroll: true });
+    }
+  });
+});
+
+  </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
